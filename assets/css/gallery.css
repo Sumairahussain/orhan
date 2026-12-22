@@ -1,0 +1,374 @@
+/*=================================
+        GALLERY HERO
+==================================*/
+
+.gallery-hero{
+
+    min-height:450px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.72),
+        rgba(11,93,59,.72)
+    ),
+    url("../images/gallery\ hero.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.gallery-hero-content{
+    max-width:750px;
+    margin:auto;
+}
+
+.gallery-hero-content span{
+
+    color:#D4AF37;
+
+    font-size:14px;
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+.gallery-hero-content h1{
+
+    color:#fff;
+
+    font-size:48px;
+    font-weight:700;
+
+    margin:15px 0;
+
+}
+
+.gallery-hero-content p{
+
+    color:#fff;
+
+    font-size:17px;
+    line-height:1.7;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .gallery-hero{
+
+        min-height:400px;
+        padding:60px 20px;
+
+    }
+
+    .gallery-hero-content h1{
+
+        font-size:34px;
+
+    }
+
+    .gallery-hero-content p{
+
+        font-size:15px;
+
+    }
+
+}
+/*=================================
+        GALLERY HERO END
+==================================*/
+
+/*=================================
+        TRAVEL GALLERY
+==================================*/
+
+.travel-gallery{
+    padding:80px 0;
+    background:#f8f9f7;
+}
+
+.gallery-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.gallery-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.gallery-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.gallery-heading p{
+    color:#666;
+}
+
+
+/*=================================
+        GALLERY IMAGES
+==================================*/
+
+.gallery-item{
+    height:260px;
+    overflow:hidden;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+
+    transition:transform .4s ease;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.08);
+}
+
+
+/*=================================
+            MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .travel-gallery{
+        padding:60px 15px;
+    }
+
+    .gallery-heading h2{
+        font-size:30px;
+    }
+
+    .gallery-item{
+        height:230px;
+    }
+
+}
+
+/*=================================
+        TRAVEL GALLERY END
+==================================*/
+
+/*=================================
+        GALLERY LIGHTBOX
+==================================*/
+
+.gallery-lightbox{
+
+    display:none;
+
+    position:fixed;
+
+    z-index:9999;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.90);
+
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.gallery-lightbox img{
+
+    max-width:90%;
+    max-height:90%;
+
+    object-fit:contain;
+
+    border-radius:10px;
+
+}
+
+.gallery-close{
+
+    position:absolute;
+
+    top:20px;
+    right:35px;
+
+    color:#fff;
+
+    font-size:45px;
+
+    cursor:pointer;
+
+    line-height:1;
+
+}
+
+.gallery-close:hover{
+
+    color:#D4AF37;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .gallery-lightbox{
+        padding:15px;
+    }
+
+    .gallery-lightbox img{
+        max-width:95%;
+        max-height:85%;
+    }
+
+    .gallery-close{
+
+        top:15px;
+        right:20px;
+
+        font-size:38px;
+
+    }
+
+}
+
+/*=================================
+        GALLERY LIGHTBOX END
+==================================*/
+/*=================================
+          GALLERY CTA
+==================================*/
+
+.gallery-cta{
+
+    padding:90px 20px;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.86),
+        rgba(11,93,59,.86)
+    ),
+    url("../images/gallery\ cta.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.gallery-cta-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.gallery-cta-content span{
+
+    color:#D4AF37;
+
+    font-size:14px;
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+.gallery-cta-content h2{
+
+    color:#fff;
+
+    font-size:40px;
+    font-weight:700;
+
+    margin:15px 0;
+
+}
+
+.gallery-cta-content p{
+
+    color:#fff;
+
+    font-size:17px;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+.gallery-cta-btn{
+
+    display:inline-block;
+
+    padding:13px 32px;
+
+    background:#D4AF37;
+
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.gallery-cta-btn:hover{
+
+    background:#fff;
+
+    color:#0B5D3B;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .gallery-cta{
+
+        padding:70px 20px;
+
+    }
+
+    .gallery-cta-content h2{
+
+        font-size:30px;
+
+    }
+
+    .gallery-cta-content p{
+
+        font-size:15px;
+
+    }
+
+}
+/*=================================
+          GALLERY CTA END
+==================================*/

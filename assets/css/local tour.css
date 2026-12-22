@@ -1,0 +1,459 @@
+/*=================================
+        LOCAL TOURS HERO
+==================================*/
+
+.local-tours-hero{
+    min-height:550px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.78),
+        rgba(11,93,59,.78)
+    ),
+    url("../images/local\ tour\ hero.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.local-tours-content{
+    max-width:750px;
+    color:#fff;
+}
+
+.local-tours-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.local-tours-content h1{
+    font-size:52px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.local-tours-content p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.local-tours-btn{
+    display:inline-block;
+
+    padding:13px 30px;
+
+    background:#D4AF37;
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.local-tours-btn:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/*=================================
+            MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .local-tours-hero{
+        min-height:500px;
+        padding:60px 20px;
+    }
+
+    .local-tours-content h1{
+        font-size:38px;
+    }
+
+    .local-tours-content p{
+        font-size:15px;
+    }
+
+}
+/*=================================
+        LOCAL TOURS HERO END
+==================================*/
+
+/*=================================
+      LOCAL TOUR PACKAGES
+==================================*/
+
+.local-tour-packages{
+    padding:80px 0;
+    background:#f8f9f7;
+}
+
+.local-tour-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.local-tour-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.local-tour-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.local-tour-heading p{
+    color:#666;
+}
+
+
+/* CARD */
+
+.local-tour-card{
+    height:100%;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.07);
+
+    transition:.3s;
+}
+
+.local-tour-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+
+/* IMAGE */
+
+.local-tour-image{
+    width:100%;
+    height:210px;
+    overflow:hidden;
+}
+
+.local-tour-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.local-tour-card:hover .local-tour-image img{
+    transform:scale(1.06);
+}
+
+
+/* CONTENT */
+
+.local-tour-content{
+    padding:22px;
+}
+
+.local-tour-content h3{
+    color:#0B5D3B;
+    font-size:21px;
+    font-weight:700;
+}
+
+.local-tour-content p{
+    color:#666;
+    font-size:14px;
+    line-height:1.6;
+    min-height:68px;
+}
+
+.local-tour-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+
+    margin:18px 0;
+
+    font-size:13px;
+}
+
+.local-tour-info span{
+    color:#666;
+}
+
+.local-tour-info strong{
+    color:#D4AF37;
+}
+
+.local-tour-btn{
+    display:block;
+    text-align:center;
+
+    padding:10px;
+
+    background:#0B5D3B;
+    color:#fff;
+
+    border-radius:25px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.local-tour-btn:hover{
+    background:#D4AF37;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .local-tour-packages{
+        padding:60px 15px;
+    }
+
+    .local-tour-heading h2{
+        font-size:30px;
+    }
+
+    .local-tour-image{
+        height:220px;
+    }
+
+    .local-tour-content p{
+        min-height:auto;
+    }
+
+}
+/*=================================
+      LOCAL TOUR PACKAGES END
+==================================*/
+
+/*=================================
+        LOCAL WHY CHOOSE US
+==================================*/
+
+.local-why{
+    padding:80px 0;
+    background:#fff;
+}
+
+.local-why-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.local-why-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.local-why-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.local-why-heading p{
+    color:#666;
+}
+
+
+/* CARDS */
+
+.local-why-card{
+    height:100%;
+    padding:35px 20px;
+    text-align:center;
+
+    border:1px solid #eee;
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.local-why-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.local-why-card i{
+    font-size:32px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.local-why-card h3{
+    color:#0B5D3B;
+    font-size:20px;
+    font-weight:700;
+}
+
+.local-why-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .local-why{
+        padding:60px 15px;
+    }
+
+    .local-why-heading h2{
+        font-size:30px;
+    }
+
+}
+/*=================================
+        LOCAL WHY CHOOSE US END
+==================================*/
+/*=================================
+        LOCAL TOURS CTA
+==================================*/
+
+.local-tour-cta{
+
+    padding:90px 20px;
+
+    background:
+    linear-gradient(
+    rgba(11,93,59,.88),
+    rgba(11,93,59,.88)
+    ),
+    url("../images/local\ tour\ cta.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.local-tour-cta-content{
+
+    max-width:800px;
+    margin:auto;
+
+}
+
+.local-tour-cta-content span{
+
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+
+}
+
+.local-tour-cta-content h2{
+
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+    margin:15px 0;
+
+}
+
+.local-tour-cta-content p{
+
+    color:#fff;
+    font-size:17px;
+    margin-bottom:30px;
+
+}
+
+.local-tour-cta-buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+
+}
+
+.local-tour-book,
+.local-tour-contact{
+
+    padding:13px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.local-tour-book{
+
+    background:#D4AF37;
+    color:#fff;
+
+}
+
+.local-tour-book:hover{
+
+    background:#fff;
+    color:#0B5D3B;
+
+}
+
+.local-tour-contact{
+
+    border:2px solid #fff;
+    color:#fff;
+
+}
+
+.local-tour-contact:hover{
+
+    background:#fff;
+    color:#0B5D3B;
+
+}
+
+@media(max-width:768px){
+
+    .local-tour-cta{
+
+        padding:70px 20px;
+
+    }
+
+    .local-tour-cta-content h2{
+
+        font-size:30px;
+
+    }
+
+    .local-tour-cta-content p{
+
+        font-size:15px;
+
+    }
+
+}
+/*=================================
+        LOCAL TOURS CTA END
+==================================*/

@@ -1,0 +1,407 @@
+/*=================================
+    INTERNATIONAL FLIGHT HERO
+==================================*/
+
+.international-hero{
+    min-height:550px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.78),
+        rgba(11,93,59,.78)
+    ),
+    url("../images/international-flight\ hero.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.international-hero-content{
+    max-width:750px;
+    color:#fff;
+}
+
+.international-hero-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.international-hero-content h1{
+    font-size:52px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.international-hero-content p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.international-hero-btn{
+    display:inline-block;
+
+    padding:13px 30px;
+
+    background:#D4AF37;
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.international-hero-btn:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/*=================================
+        MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .international-hero{
+        min-height:500px;
+        padding:60px 20px;
+    }
+
+    .international-hero-content h1{
+        font-size:38px;
+    }
+
+    .international-hero-content p{
+        font-size:15px;
+    }
+
+}
+/*=================================
+    INTERNATIONAL FLIGHT HERO END
+==================================*/
+
+/*=================================
+    INTERNATIONAL DESTINATIONS
+==================================*/
+
+.international-destinations{
+    padding:80px 0;
+    background:#f8f9f7;
+}
+
+.international-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.international-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.international-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.international-heading p{
+    color:#666;
+}
+
+
+/* DESTINATION CARD */
+
+.destination-card{
+    height:100%;
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.07);
+
+    transition:.3s;
+}
+
+.destination-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+.destination-image{
+    width:100%;
+    height:220px;
+    overflow:hidden;
+}
+
+.destination-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    transition:.4s;
+}
+
+.destination-card:hover .destination-image img{
+    transform:scale(1.06);
+}
+
+.destination-content{
+    padding:25px;
+}
+
+.destination-content h3{
+    color:#0B5D3B;
+    font-size:22px;
+    font-weight:700;
+}
+
+.destination-content p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.destination-btn{
+    display:inline-block;
+
+    padding:10px 23px;
+
+    background:#0B5D3B;
+    color:#fff;
+
+    border-radius:25px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.destination-btn:hover{
+    background:#D4AF37;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .international-destinations{
+        padding:60px 15px;
+    }
+
+    .international-heading h2{
+        font-size:30px;
+    }
+
+    .destination-image{
+        height:210px;
+    }
+
+}
+/*=================================
+    INTERNATIONAL DESTINATIONS END
+==================================*/
+/*=================================
+        INTERNATIONAL WHY US
+==================================*/
+
+.international-why{
+    padding:80px 0;
+    background:#fff;
+}
+
+.international-why-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.international-why-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.international-why-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.international-why-heading p{
+    color:#666;
+}
+
+
+/* CARDS */
+
+.international-why-card{
+    height:100%;
+    padding:35px 20px;
+
+    text-align:center;
+
+    border:1px solid #eee;
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.international-why-card:hover{
+    transform:translateY(-7px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.international-why-card i{
+    font-size:32px;
+    color:#D4AF37;
+
+    margin-bottom:20px;
+}
+
+.international-why-card h3{
+    color:#0B5D3B;
+    font-size:20px;
+    font-weight:700;
+}
+
+.international-why-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .international-why{
+        padding:60px 15px;
+    }
+
+    .international-why-heading h2{
+        font-size:30px;
+    }
+
+}
+/*=================================
+        INTERNATIONAL WHY US END
+==================================*/
+/*=================================
+        INTERNATIONAL CTA
+==================================*/
+
+.international-cta{
+    padding:90px 20px;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.88),
+        rgba(11,93,59,.88)
+    ),
+    url("../images/inter\ last\ pic.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.international-cta-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.international-cta-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.international-cta-content h2{
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.international-cta-content p{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.international-cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.international-cta-book,
+.international-cta-contact{
+    padding:13px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.international-cta-book{
+    background:#D4AF37;
+    color:#fff;
+}
+
+.international-cta-book:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+.international-cta-contact{
+    border:2px solid #fff;
+    color:#fff;
+}
+
+.international-cta-contact:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .international-cta{
+        padding:70px 20px;
+    }
+
+    .international-cta-content h2{
+        font-size:30px;
+    }
+
+    .international-cta-content p{
+        font-size:15px;
+    }
+
+}
+/*=================================
+        INTERNATIONAL CTA END
+==================================*/

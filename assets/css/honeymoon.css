@@ -1,0 +1,470 @@
+/*=================================
+        HONEYMOON HERO
+==================================*/
+
+.honeymoon-hero{
+
+    min-height:550px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.70),
+        rgba(11,93,59,.70)
+    ),
+    url("../images/honeymoon\ hero.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.honeymoon-hero-content{
+
+    max-width:700px;
+    color:#fff;
+
+}
+
+.honeymoon-hero-content span{
+
+    color:#D4AF37;
+
+    font-size:14px;
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+.honeymoon-hero-content h1{
+
+    font-size:52px;
+    font-weight:700;
+
+    margin:15px 0;
+
+}
+
+.honeymoon-hero-content p{
+
+    font-size:18px;
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+.honeymoon-hero-btn{
+
+    display:inline-block;
+
+    padding:13px 30px;
+
+    background:#D4AF37;
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.honeymoon-hero-btn:hover{
+
+    background:#fff;
+    color:#0B5D3B;
+
+}
+
+
+/*=================================
+            MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .honeymoon-hero{
+
+        min-height:500px;
+        padding:60px 20px;
+
+    }
+
+    .honeymoon-hero-content h1{
+
+        font-size:38px;
+
+    }
+
+    .honeymoon-hero-content p{
+
+        font-size:15px;
+
+    }
+
+}
+/*=================================
+        HONEYMOON HERO END
+==================================*/
+
+/*=================================
+      HONEYMOON PACKAGES
+==================================*/
+
+.honeymoon-packages{
+    padding:80px 0;
+    background:#f8f9f7;
+}
+
+.honeymoon-packages-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.honeymoon-packages-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.honeymoon-packages-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.honeymoon-packages-heading p{
+    color:#666;
+}
+
+
+/*=================================
+            CARD
+==================================*/
+
+.honeymoon-card{
+    height:100%;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.07);
+
+    transition:.3s;
+}
+
+.honeymoon-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+
+/* IMAGE */
+
+.honeymoon-card-image{
+    width:100%;
+    height:210px;
+    overflow:hidden;
+}
+
+.honeymoon-card-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.honeymoon-card:hover .honeymoon-card-image img{
+    transform:scale(1.06);
+}
+
+
+/* CONTENT */
+
+.honeymoon-card-content{
+    padding:22px;
+}
+
+.honeymoon-card-content h3{
+    color:#0B5D3B;
+    font-size:21px;
+    font-weight:700;
+}
+
+.honeymoon-card-content p{
+    color:#666;
+    font-size:14px;
+    line-height:1.6;
+    min-height:68px;
+}
+
+
+/* INFO */
+
+.honeymoon-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+
+    margin:18px 0;
+
+    font-size:13px;
+}
+
+.honeymoon-info span{
+    color:#666;
+}
+
+.honeymoon-info strong{
+    color:#D4AF37;
+}
+
+
+/* BUTTON */
+
+.honeymoon-card-btn{
+    display:block;
+    text-align:center;
+
+    padding:10px;
+
+    background:#0B5D3B;
+    color:#fff;
+
+    border-radius:25px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.honeymoon-card-btn:hover{
+    background:#D4AF37;
+}
+
+
+/*=================================
+            MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .honeymoon-packages{
+        padding:60px 15px;
+    }
+
+    .honeymoon-packages-heading h2{
+        font-size:30px;
+    }
+
+    .honeymoon-card-image{
+        height:220px;
+    }
+
+    .honeymoon-card-content p{
+        min-height:auto;
+    }
+
+}
+/*=================================
+            CARD END
+==================================*/
+/*=================================
+      HONEYMOON WHY CHOOSE US
+==================================*/
+
+.honeymoon-why{
+    padding:80px 0;
+    background:#fff;
+}
+
+.honeymoon-why-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.honeymoon-why-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.honeymoon-why-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.honeymoon-why-heading p{
+    color:#666;
+}
+
+
+/* CARDS */
+
+.honeymoon-why-card{
+    height:100%;
+    padding:35px 20px;
+    text-align:center;
+
+    border:1px solid #eee;
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.honeymoon-why-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.honeymoon-why-card i{
+    font-size:32px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.honeymoon-why-card h3{
+    color:#0B5D3B;
+    font-size:20px;
+    font-weight:700;
+}
+
+.honeymoon-why-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .honeymoon-why{
+        padding:60px 15px;
+    }
+
+    .honeymoon-why-heading h2{
+        font-size:30px;
+    }
+
+}
+/*=================================
+      HONEYMOON WHY CHOOSE US END
+==================================*/
+
+/*=================================
+        HONEYMOON CTA
+==================================*/
+
+.honeymoon-cta{
+
+    padding:90px 20px;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.85),
+        rgba(11,93,59,.85)
+    ),
+    url("../images/honeymoon\ cta.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.honeymoon-cta-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.honeymoon-cta-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.honeymoon-cta-content h2{
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.honeymoon-cta-content p{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.honeymoon-cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.honeymoon-cta-book,
+.honeymoon-cta-contact{
+    padding:13px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.honeymoon-cta-book{
+    background:#D4AF37;
+    color:#fff;
+}
+
+.honeymoon-cta-book:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+.honeymoon-cta-contact{
+    border:2px solid #fff;
+    color:#fff;
+}
+
+.honeymoon-cta-contact:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .honeymoon-cta{
+        padding:70px 20px;
+    }
+
+    .honeymoon-cta-content h2{
+        font-size:30px;
+    }
+
+    .honeymoon-cta-content p{
+        font-size:15px;
+    }
+
+}
+/*=================================
+        HONEYMOON CTA END
+==================================*/

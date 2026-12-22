@@ -1,0 +1,495 @@
+/*=====================================
+        ABOUT COMPANY
+======================================*/
+
+.about-company{
+    padding:100px 0;
+    background:#fff;
+}
+
+.section-subtitle{
+    color:#D4AF37;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+.section-title{
+    font-size:42px;
+    font-weight:700;
+    color:#0B5D3B;
+    margin:15px 0;
+}
+
+.about-company p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.about-list{
+    list-style:none;
+    padding:0;
+}
+
+.about-list li{
+    margin-bottom:15px;
+    font-size:17px;
+}
+
+.about-list i{
+    color:#D4AF37;
+    margin-right:10px;
+}
+
+.about-company img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.section-title{
+    font-size:32px;
+}
+
+.about-company{
+    text-align:center;
+}
+
+.about-list{
+    text-align:left;
+}
+
+}
+/*=====================================
+        ABOUT COMPANY END
+======================================*/
+
+
+/*==============================
+      WHY CHOOSE US
+===============================*/
+
+.why-choose{
+    background:#F8F9FA;
+    padding:100px 0;
+}
+
+.choose-card{
+    background:#fff;
+    padding:35px 25px;
+    text-align:center;
+    border-radius:20px;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    height:100%;
+}
+
+.choose-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.12);
+}
+
+.choose-card i{
+    font-size:45px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.choose-card h4{
+    color:#0B5D3B;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.choose-card p{
+    color:#666;
+    font-size:15px;
+    line-height:1.7;
+}
+/*==============================
+      WHY CHOOSE US END
+===============================*/
+
+
+/*==============================
+    MISSION & VISION
+===============================*/
+
+.mission-vision{
+    padding:100px 0;
+    background:#fff;
+}
+
+.mv-card{
+    background:#fff;
+    border-radius:20px;
+    padding:40px 30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+    height:100%;
+}
+
+.mv-card:hover{
+    transform:translateY(-10px);
+}
+
+.mv-icon{
+    width:80px;
+    height:80px;
+    background:#D4AF37;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.mv-card h3{
+    color:#0B5D3B;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+.mv-card p{
+    color:#666;
+    line-height:1.8;
+}
+
+/*==============================
+    MISSION & VISION END
+===============================*/
+
+/*==================================
+        COUNTER SECTION
+===================================*/
+
+
+   
+.counter-section{
+    padding:100px 0;
+    background:
+
+linear-gradient(rgba(11,93,59,.92),rgba(11,93,59,.92)),
+url("../images/about\ image\ 3.png");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+     padding:100px 0;
+}
+.counter-section .section-title{
+    color:#fff;
+}
+.counter-box{
+    background:rgba(255,255,255,.08);
+    padding:35px 20px;
+    border-radius:20px;
+    transition:.4s;
+     backdrop-filter: blur(12px);
+     border:1px solid rgba(255,255,255,.15);
+}
+
+
+.counter-box:hover{
+    transform:translateY(-10px);
+    background:#D4AF37;
+}
+.counter-box:hover i{
+    transform:rotate(10deg) scale(1.15);
+    transition:.4s;
+}
+.counter-box i{
+    font-size:45px;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.counter-box h2{
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+}
+
+.counter-box p{
+    color:#fff;
+    margin-top:10px;
+    font-size:18px;
+}
+.section-title::after{
+    content:"";
+    width:90px;
+    height:4px;
+    background:#D4AF37;
+    display:block;
+    margin:15px auto 0;
+    border-radius:20px;
+}
+/*==================================
+        COUNTER SECTION END
+===================================*/
+
+/*=================================
+        TESTIMONIALS
+==================================*/
+
+.testimonials{
+
+    padding:100px 0;
+
+    background:#F8F9FA;
+
+}
+
+.testimonial-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px 30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.testimonial-card img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #D4AF37;
+
+    margin-bottom:20px;
+
+}
+
+.testimonial-card h4{
+
+    color:#0B5D3B;
+
+    margin-bottom:5px;
+
+}
+
+.testimonial-card small{
+
+    color:#777;
+
+}
+
+.stars{
+
+    margin:15px 0;
+
+}
+
+.stars i{
+
+    color:#D4AF37;
+
+}
+
+.testimonial-card p{
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+/*=================================
+        TESTIMONIALS END
+==================================*/
+
+/*=================================
+        CALL TO ACTION
+==================================*/
+
+.cta-section{
+
+    padding:100px 0;
+
+    background:
+    linear-gradient(rgba(11,93,59,.88),rgba(11,93,59,.88)),
+    url("../images/ready\ to\ start.png");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+}
+
+
+.cta-content{
+
+    text-align:center;
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.cta-content h2{
+
+    color:#fff;
+
+    font-size:48px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+.cta-content h2::after{
+    content:"";
+    width:100px;
+    height:4px;
+    background:#D4AF37;
+    display:block;
+    margin:20px auto 0;
+    border-radius:20px;
+}
+
+.cta-content p{
+
+    color:#f2f2f2;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+.cta-btns{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn-book{
+
+    background:#D4AF37;
+
+    color:#fff;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+.btn-book,
+.btn-contact{
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+.btn-book:hover{
+
+    background:#fff;
+
+    color:#0B5D3B;
+
+}
+.btn-book:hover,
+.btn-contact:hover{
+    transform:translateY(-5px);
+}
+
+.btn-contact{
+
+    border:2px solid #fff;
+
+    color:#fff;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.btn-contact:hover{
+
+    background:#fff;
+
+    color:#0B5D3B;
+
+}
+
+@media(max-width:768px){
+
+.cta-content h2{
+
+font-size:34px;
+
+}
+
+.cta-content p{
+
+font-size:16px;
+
+}
+
+}
+
+.plane-icon{
+    font-size:45px;
+    color:#D4AF37;
+    margin-bottom:20px;
+    animation:fly 3s ease-in-out infinite;
+}
+
+@keyframes fly{
+    0%,100%{
+        transform:translateX(-20px);
+    }
+    50%{
+        transform:translateX(20px);
+    }
+}
+
+/*=================================
+        CALL TO ACTION END
+==================================*/
+

@@ -1,0 +1,436 @@
+/*=================================
+      INTERNATIONAL TOURS HERO
+==================================*/
+
+.international-tours-hero{
+    min-height:550px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.78),
+        rgba(11,93,59,.78)
+    ),
+    url("../images/international\ tour\ first.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.international-tours-content{
+    max-width:750px;
+    color:#fff;
+}
+
+.international-tours-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.international-tours-content h1{
+    font-size:52px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.international-tours-content p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.international-tours-btn{
+    display:inline-block;
+
+    padding:13px 30px;
+
+    background:#D4AF37;
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.international-tours-btn:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/*=================================
+          MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .international-tours-hero{
+        min-height:500px;
+        padding:60px 20px;
+    }
+
+    .international-tours-content h1{
+        font-size:38px;
+    }
+
+    .international-tours-content p{
+        font-size:15px;
+    }
+
+}
+/*=================================
+      INTERNATIONAL TOURS HERO END
+==================================*/
+
+/*=================================
+    INTERNATIONAL TOUR PACKAGES
+==================================*/
+
+.international-tour-packages{
+    padding:80px 0;
+    background:#f8f9f7;
+}
+
+.tour-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.tour-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.tour-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.tour-heading p{
+    color:#666;
+}
+
+
+/* CARD */
+
+.tour-card{
+    height:100%;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.07);
+
+    transition:.3s;
+}
+
+.tour-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+
+/* IMAGE */
+
+.tour-image{
+    width:100%;
+    height:210px;
+    overflow:hidden;
+}
+
+.tour-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    transition:.4s;
+}
+
+.tour-card:hover .tour-image img{
+    transform:scale(1.06);
+}
+
+
+/* CONTENT */
+
+.tour-content{
+    padding:22px;
+}
+
+.tour-content h3{
+    color:#0B5D3B;
+    font-size:21px;
+    font-weight:700;
+}
+
+.tour-content p{
+    color:#666;
+    font-size:14px;
+    line-height:1.6;
+    min-height:68px;
+}
+
+.tour-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+
+    margin:18px 0;
+
+    font-size:13px;
+}
+
+.tour-info span{
+    color:#666;
+}
+
+.tour-info strong{
+    color:#D4AF37;
+}
+
+.tour-btn{
+    display:block;
+    text-align:center;
+
+    padding:10px;
+
+    background:#0B5D3B;
+    color:#fff;
+
+    border-radius:25px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.tour-btn:hover{
+    background:#D4AF37;
+}
+
+
+/*=================================
+          MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .international-tour-packages{
+        padding:60px 15px;
+    }
+
+    .tour-heading h2{
+        font-size:30px;
+    }
+
+    .tour-image{
+        height:220px;
+    }
+
+    .tour-content p{
+        min-height:auto;
+    }
+
+}
+/*================================= 
+    INTERNATIONAL TOUR PACKAGES END
+==================================*/
+/*=================================
+        TOURS WHY CHOOSE US
+==================================*/
+
+.international-tours-why{
+    padding:80px 0;
+    background:#fff;
+}
+
+.tours-why-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.tours-why-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.tours-why-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.tours-why-heading p{
+    color:#666;
+}
+
+
+/* CARDS */
+
+.tours-why-card{
+    height:100%;
+    padding:35px 20px;
+    text-align:center;
+
+    border:1px solid #eee;
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.tours-why-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.tours-why-card i{
+    font-size:32px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.tours-why-card h3{
+    color:#0B5D3B;
+    font-size:20px;
+    font-weight:700;
+}
+
+.tours-why-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .international-tours-why{
+        padding:60px 15px;
+    }
+
+    .tours-why-heading h2{
+        font-size:30px;
+    }
+
+}
+/*=================================
+        TOURS WHY CHOOSE US END
+==================================*/
+/*=================================
+      INTERNATIONAL TOURS CTA
+==================================*/
+
+.international-tours-cta{
+    padding:90px 20px;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.88),
+        rgba(11,93,59,.88)
+    ),
+    url("../images/iner\ last\ image.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.international-tours-cta-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.international-tours-cta-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.international-tours-cta-content h2{
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.international-tours-cta-content p{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.international-tours-cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.tours-cta-book,
+.tours-cta-contact{
+    padding:13px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.tours-cta-book{
+    background:#D4AF37;
+    color:#fff;
+}
+
+.tours-cta-book:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+.tours-cta-contact{
+    border:2px solid #fff;
+    color:#fff;
+}
+
+.tours-cta-contact:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .international-tours-cta{
+        padding:70px 20px;
+    }
+
+    .international-tours-cta-content h2{
+        font-size:30px;
+    }
+
+    .international-tours-cta-content p{
+        font-size:15px;
+    }
+
+}
+/*=================================
+      INTERNATIONAL TOURS CTA END
+==================================*/

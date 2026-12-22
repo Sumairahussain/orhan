@@ -1,0 +1,395 @@
+/*=================================
+        BUSINESS TRAVEL HERO
+==================================*/
+
+.business-travel-hero{
+
+    min-height:550px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.78),
+        rgba(11,93,59,.78)
+    ),
+    url("../images/business\ hero.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.business-travel-content{
+
+    max-width:750px;
+    color:#fff;
+
+}
+
+.business-travel-content span{
+
+    color:#D4AF37;
+
+    font-size:14px;
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+.business-travel-content h1{
+
+    font-size:52px;
+    font-weight:700;
+
+    margin:15px 0;
+
+}
+
+.business-travel-content p{
+
+    font-size:18px;
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+.business-travel-btn{
+
+    display:inline-block;
+
+    padding:13px 30px;
+
+    background:#D4AF37;
+    color:#fff;
+
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.business-travel-btn:hover{
+
+    background:#fff;
+    color:#0B5D3B;
+
+}
+
+
+/*=================================
+            MOBILE
+==================================*/
+
+@media(max-width:768px){
+
+    .business-travel-hero{
+
+        min-height:500px;
+
+        padding:60px 20px;
+
+    }
+
+    .business-travel-content h1{
+
+        font-size:38px;
+
+    }
+
+    .business-travel-content p{
+
+        font-size:15px;
+
+    }
+
+}
+/*=================================
+        BUSINESS TRAVEL HERO END
+==================================*/
+
+/*=================================
+      BUSINESS TRAVEL SERVICES
+==================================*/
+
+.business-services{
+    padding:80px 0;
+    background:#f8f9f7;
+}
+
+.business-services-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.business-services-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.business-services-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.business-services-heading p{
+    color:#666;
+}
+
+
+/* CARDS */
+
+.business-service-card{
+    height:100%;
+    padding:35px 20px;
+    text-align:center;
+
+    background:#fff;
+
+    border:1px solid #eee;
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.business-service-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.business-service-card i{
+    font-size:32px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.business-service-card h3{
+    color:#0B5D3B;
+    font-size:20px;
+    font-weight:700;
+}
+
+.business-service-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .business-services{
+        padding:60px 15px;
+    }
+
+    .business-services-heading h2{
+        font-size:30px;
+    }
+
+}
+/*=================================
+      BUSINESS TRAVEL SERVICES END
+==================================*/
+
+/*=================================
+      BUSINESS WHY CHOOSE US
+==================================*/
+
+.business-why{
+    padding:80px 0;
+    background:#fff;
+}
+
+.business-why-heading{
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.business-why-heading span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.business-why-heading h2{
+    color:#0B5D3B;
+    font-size:38px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.business-why-heading p{
+    color:#666;
+}
+
+
+/* CARDS */
+
+.business-why-card{
+    height:100%;
+    padding:35px 20px;
+    text-align:center;
+
+    border:1px solid #eee;
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.business-why-card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.business-why-card i{
+    font-size:32px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.business-why-card h3{
+    color:#0B5D3B;
+    font-size:20px;
+    font-weight:700;
+}
+
+.business-why-card p{
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .business-why{
+        padding:60px 15px;
+    }
+
+    .business-why-heading h2{
+        font-size:30px;
+    }
+
+}
+/*=================================
+      BUSINESS WHY CHOOSE US end
+==================================*/
+
+/*=================================
+        BUSINESS TRAVEL CTA
+==================================*/
+
+.business-travel-cta{
+
+    padding:90px 20px;
+
+    background:
+    linear-gradient(
+        rgba(11,93,59,.88),
+        rgba(11,93,59,.88)
+    ),
+    url("../images/business\ cta.png");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.business-travel-cta-content{
+    max-width:800px;
+    margin:auto;
+}
+
+.business-travel-cta-content span{
+    color:#D4AF37;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.business-travel-cta-content h2{
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.business-travel-cta-content p{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.business-travel-cta-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.business-cta-book,
+.business-cta-contact{
+    padding:13px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.business-cta-book{
+    background:#D4AF37;
+    color:#fff;
+}
+
+.business-cta-book:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+.business-cta-contact{
+    border:2px solid #fff;
+    color:#fff;
+}
+
+.business-cta-contact:hover{
+    background:#fff;
+    color:#0B5D3B;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .business-travel-cta{
+        padding:70px 20px;
+    }
+
+    .business-travel-cta-content h2{
+        font-size:30px;
+    }
+
+    .business-travel-cta-content p{
+        font-size:15px;
+    }
+
+}
+
+/*=================================
+        BUSINESS TRAVEL CTA END
+==================================*/
